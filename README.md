@@ -1,6 +1,3 @@
-Aquí tienes el contenido formateado en Markdown:
-
-```markdown
 # README - Mini aplicación Flask con MySQL usando XAMPP y phpMyAdmin
 
 ## 1. Objetivo
