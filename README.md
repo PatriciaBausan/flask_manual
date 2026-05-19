@@ -1,4 +1,4 @@
-# README - Mini aplicación Flask con MySQL usando XAMPP y phpMyAdmin
+# Mini aplicación Flask con MySQL usando XAMPP y phpMyAdmin
 
 ## 1. Objetivo
 
